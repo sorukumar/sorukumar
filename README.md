@@ -1,6 +1,6 @@
 ### Saurabh Kumar
 
-Austin, Texas · Data, AI Evaluation & Open Financial Infrastructure
+Austin, Texas · Data Analysis, Local LLMs, AI Evaluation & Open Financial Infrastructure
 
 Founder of **[Bitcoin Data Labs](https://bitcoindatalabs.org/)** (a 501(c)(3) open-source research lab) and **[OrangeMetrics](https://orangemetrics.xyz/)**. Previously led experimentation at News Corp's Realtor.com and product optimization and measurement at PayPal across two decades in data, risk, and financial systems.
 
@@ -9,7 +9,7 @@ Founder of **[Bitcoin Data Labs](https://bitcoindatalabs.org/)** (a 501(c)(3) op
 #### Organizations & Labs
 
 - **[Bitcoin Data Labs](https://bitcoindatalabs.org/)** — 501(c)(3) open-source research lab publishing Bitcoin & Lightning telemetry, empirical security studies, Python libraries, and open-weight LLM evaluations.
-- **[OrangeMetrics](https://orangemetrics.xyz/)** — Enterprise data infrastructure, OPulse, Orangograph, and custom AI evaluation systems.
+- **[OrangeMetrics](https://orangemetrics.xyz/)** — Enterprise data engineering, [private local LLM deployments](https://orangemetrics.xyz/local-llm/), [custom AI evaluation harnesses](https://orangemetrics.xyz/evaluations/), OPulse, and Fractional CDO advisory.
 - **[Tennis Analytics](https://github.com/sorukumar/tml-data)** — Open-source match datasets, quantitative modeling, and interactive visualizations.
 
 #### Empirical Research (`arXiv`)
@@ -30,10 +30,10 @@ Founder of **[Bitcoin Data Labs](https://bitcoindatalabs.org/)** (a 501(c)(3) op
 
 #### Open Infrastructure, Benchmarks & Books
 
-- **[`edgar-eval`](https://github.com/bitcoindatalabs/edgar-eval)** — Deterministic scaffolding bringing compact 27B open-weight models to frontier parity on SEC S-1 analysis ([leaderboard](https://bitcoindatalabs.github.io/edgar-eval/))
+- **[`edgar-eval`](https://github.com/bitcoindatalabs/edgar-eval)** — Open-source deterministic SEC iXBRL factsheet extraction and evaluation harness for local open-weight models ([evaluation overview](https://orangemetrics.xyz/evaluations/))
 - **[`bitcoindatalabs-mcp`](https://pypi.org/project/bitcoindatalabs-mcp/)** — Zero-clone MCP server giving AI agents DuckDB access to 11 Bitcoin Data Labs datasets & 1,009 OSS repos
-- **Open Books** — [*The Art of Experimentation*](https://sorukumar.github.io/TheArtofExperimentation/) · [*No-BS Lightning Analytics*](https://sorukumar.github.io/No-BS-LightningAnalytics/)
+- **Open Books & Writing** — [*The Art of Experimentation*](https://sorukumar.com/writing/experimentation/) · [*No-BS Lightning Analytics*](https://sorukumar.github.io/No-BS-LightningAnalytics/) · [Full 2009–2026 Writing Archive](https://sorukumar.com/writing/)
 
 ---
 
-[sorukumar.com](https://sorukumar.com/) · [Press & Research](https://sorukumar.com/press.html) · [ORCID](https://orcid.org/0009-0004-7944-3492) · [Google Scholar](https://scholar.google.com/citations?user=oaY9a0UAAAAJ) · [LinkedIn](https://www.linkedin.com/in/sorukumar/) · [X](https://x.com/sorukumar) · [YouTube (@BitcoinDataLabs)](https://www.youtube.com/@BitcoinDataLabs)
+[sorukumar.com](https://sorukumar.com/) · [Writing & Books](https://sorukumar.com/writing/) · [Press & Research](https://sorukumar.com/press.html) · [ORCID](https://orcid.org/0009-0004-7944-3492) · [Google Scholar](https://scholar.google.com/citations?user=oaY9a0UAAAAJ) · [LinkedIn](https://www.linkedin.com/in/sorukumar/) · [X](https://x.com/sorukumar) · [YouTube (@BitcoinDataLabs)](https://www.youtube.com/@BitcoinDataLabs)
